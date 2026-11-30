@@ -5,7 +5,8 @@ from sqlalchemy.orm import Session
 
 from app.database import get_db
 from app.routes import categories
-# from app.routers import places, cities, districts   # to enable
+from app.routes import places
+# app.routes import  cities, districts   # to enable
 # from app.routers import auth, users, itineraries    # to enable
 # from app.routers import analysis                    # to enable
 
@@ -22,7 +23,7 @@ app.add_middleware(
 
 # --- Routers ---
 app.include_router(categories.router)
-# app.include_router(places.router)
+app.include_router(places.router)
 # app.include_router(cities.router)
 # app.include_router(districts.router)
 # app.include_router(auth.router)
