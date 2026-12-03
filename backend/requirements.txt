@@ -1,0 +1,8 @@
+fastapi # web framework
+uvicorn[standard] # the server that runs FAST API
+sqlalchemy>=2.0 #The ORM
+geoalchemy2 # Adds PostGIS types (Point, MultiPolygon) to SQLAlchemy
+psycopg2-binary # The driver that connects Python to PostgreSQL
+pydantic-settings
+email-validator #Needed for email validation (EmailStr)
+python-dotenv
